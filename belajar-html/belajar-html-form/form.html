@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi</title>
+</head>
+<body>
+    <form name="Registrasi" action="receive.html" menthod="post">
+        <label for="nama">Nama:</label> <br>
+        <input type="text" name="nama" id="nama" value="Bapak"><br>
+        <label for="email"> Email:</label><br>
+        <input type="text" name="email" id="email"><br>
+        <label for="telepon">telepon:</label> <br>
+        <input type="text" name="telepon" id="telepon" value="+62"><br>
+        <input type="submit" value="Registrasi">
+        <input type="reset" value="Reset">
+    </form>
+    <hr>
+    <!-- input button -->
+    <form action="">
+        <input type="button" value="Hallo" onclick="alert('Hello')">
+        <input type="button" value="World" onclick="alert('World')">
+    </form>
+
+    <!-- input checkbox -->
+     <form action="">
+        Hobby: <br>
+
+        <input type="checkbox" name="Hobby" id="gaming" value="Gaming">
+        <label for="gaming">Gaming</label><br>
+
+        <input type="checkbox" name="Hobby" id="reading" value="Reading">
+        <label for="reading">Reading</label><br>
+
+        <input type="submit" value="Simpan">
+     </form>
+
+     <!-- input date -->
+      <form action="">
+        <label for="join_date">Tanggal masuk</label>
+        <input type="date" name="jaon_date" id="join_date" value="2025-09-26">
+      </form>
+
+      <!-- input time -->
+       <form action="">
+        <label for="jam_masuk">Jam masuk</label>
+        <input type="time" name="jam_masuk" id="jam_masuk" value="07:00"><br>
+        <label for="jam_keluar">Jam keluar</label>
+        <input type="time" name="jam_keluar" id="jam_keluar" value="12:00">
+       </form>
+       <hr>
+       <!-- input email -->
+        <form action="">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required>
+        </form>
+        <hr>
+
+        <!-- input file -->
+         <form action="receipt.html" method="post" enctype="multipart/form-data">
+            <label for="gambar">Gambar</label>
+            <input type="file" name="gambar" id="gambar">
+         </form>
+         <hr>
+
+         <!-- input hidden -->
+          <form action="">
+            <input type="hidden" name="apaaja">
+            <label for="nama">Nama</label>
+            <input type="nama" id="nama"><br>
+            <input type="submit" value="Simpan">
+          </form>
+          <hr>
+
+          <!-- input image -->
+           <form action="">
+            <label for="nama">Nama</label>
+            <input type="nama" id="nama"><br>
+            <input type="image" src="" alt="">
+          </form>
+          <hr>
+
+          <!-- input number -->
+           <form action="">
+            <label for="nilai_ujian">Nilai ujian:</label>
+            <input type="number" name="nilai_ujian" id="nilai_ujian" min="0" max="100" value="0">
+          </form>
+          <hr>
+
+          <!-- input password -->
+          <form action="" method="post">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email"> <br>
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password">
+          </form>
+          <hr>
+
+          <!-- input radio -->
+           <form action="">
+            berapa uang budi <br>
+            <input type="radio" name="jawaban" id="jawaban1" value="A"><label for="jawaban1">1000</label><br>
+            <input type="radio" name="jawaban" id="jawaban2" value="B"><label for="jawaban2">2000</label><br>
+            <input type="radio" name="jawaban" id="jawaban3" value="C"><label for="jawaban3">3000</label><br>
+            <input type="submit" value="Kirim">
+           </form>
+           <hr>
+
+           <!-- input range -->
+            <form action="">
+                <label for="nilai_ujian">Nilai Ujian:</label>
+                <input type="range" name="nilai_ujian" id="nilai_ujian" min="0" max="100" value="50" step="5">
+            </form>
+            <hr>
+
+            <!-- input telepon -->
+             <form action="">
+                <label for="telepon">Telepon</label>
+                <input type="tel" name="telepon" id="telepon" pattern="(62) [0-9] {5,20}">
+                <input type="submit" value="Kirim">
+             </form>
+             <hr>
+
+             <!-- text area tag -->
+              <form action="">
+                <label for="deskripsi">Deskripsi</label>
+                <textarea name="deskripsi" id="deskripsi" cols="10" rows="5">isi text</textarea>
+              </form>
+    
+</body>
+</html>

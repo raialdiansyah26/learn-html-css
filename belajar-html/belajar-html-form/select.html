@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select</title>
+</head>
+<body>
+  <h1>Select</h1>  
+    <form action="">
+        <label for="hobby">Hobby :</label>
+        <select name="hobby" id="hobby">
+            <option value="coding" selected>Coding</option>
+            <option value="gaming">Gaming</option>
+            <option value="reading">Reading</option>
+        </select>
+        <button type="submit">Kirim</button>
+    </form>
+    <hr>
+
+    <!-- multiple -->
+     <h1>Multiple</h1>
+     <form action="">
+        <label for="hobby">Hobby :</label>
+        <select name="hobby" id="hobby" multiple size="2">
+            <option value="coding" selected>Coding</option>
+            <option value="gaming">Gaming</option>
+            <option value="reading">Reading</option>
+        </select>
+        <button type="submit">Kirim</button>
+    </form>
+    <hr>
+
+    <!-- option grup tag -->
+     <h1>Grup tag</h1>
+     <form action="">
+        <label for="hobby">Hobby :</label>
+        <select name="hobby" id="hobby">
+            <optgroup label="gaming">
+                <option value="mobile_legend">Mobile legend</option>
+                <option value="clash_of_clans">Clash Of Clans</option>
+                <option value="digimon">Digimon</option>
+            </optgroup>
+            <optgroup label="sport">
+                <option value="voli">voli</option>
+                <option value="bola">bola</option>
+                <option value="basket">basket</option>
+            </optgroup>
+        </select>
+        <button type="submit">Kirim</button>
+    </form>
+    <hr>
+
+    <!-- data list -->
+     <h1>data list</h1>
+     <form action="">
+        <label for="hobby">Hobby :</label>
+        <input type="text" name="hobby" id="hobby" list="hobbies"> <br>
+        <button type="submit">Kirim</button>
+
+        <datalist id="hobbies">
+            <option value="volly">volly</option>
+            <option value="football">football</option>
+            <option value="futsal">futsal</option>
+        </datalist>
+     </form>
+
+     <h1> fieldset</h1>
+     <form action="">
+        <fieldset>
+            <legend>Identitas</legend>
+            <label for="nama">Nama :</label> <input type="text" name="nama" id="nama"> <br>
+            <label for="email">Email :</label> <input type="email" name="email" id="email"> <br>
+        <label for="telepon">telepon:</label> <input type="tel" name="telepon" id="telepon" pattern="[0-9]{5.20}"> <br>
+
+        </fieldset>
+     </form>
+
+</body>
+</html>

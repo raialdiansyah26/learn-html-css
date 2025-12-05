@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Area</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 100px auto 100px;
+            grid-template-rows: 50px auto 100px;
+            grid-template-areas: 
+                "header header header"
+                ". content ."
+                "footer footer footer" ;
+            
+        }
+
+        .header {
+            background-color: blueviolet;
+            grid-area: header;
+            text-align: center;
+        }
+
+        .content {
+            background-color: bisque;
+            grid-area: content;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        .footer {
+            background-color: blueviolet;
+            grid-area: footer;
+        }
+
+        .content h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            Selamat datang disini
+        </div>
+        <div class="content">
+            <h1>Ini adalah judul konten</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis dicta at illum fugiat quasi dolorum cum sunt deleniti? Saepe rem fugit harum numquam libero dolores laboriosam culpa adipisci a porro.</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquam quidem facilis atque non nihil? Dicta, ut possimus inventore eos a sunt exercitationem, doloribus dolor ducimus corrupti, tempora qui. Voluptate, fuga.</p>
+        </div>
+        <div class="footer">
+            <p>develop by siapa ya</p>
+        </div>
+    </div>
+    
+</body>
+</html>

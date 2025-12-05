@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid self</title>
+    <style>
+        .container {
+            display: grid;
+            background-color: aquamarine;
+            height: 500px;
+            grid-template-columns: 100px 100px 100px;
+            grid-template-rows: 100px 100px 100px;
+            align-items: center;
+            justify-items: center;
+            justify-content: center;
+            align-content: center;
+
+        }
+
+        .content {
+            background-color: bisque;
+            padding: 10px;
+            border: 1px solid blue;
+            text-align: center;
+        }
+
+        .content1 {
+            justify-self: start;
+            align-self: flex-start;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="content content1">1</div>
+        <div class="content">1</div>
+        <div class="content">1</div>
+        <div class="content">1</div>
+        <div class="content">1</div>
+        <div class="content">1</div>
+        <div class="content">1</div>
+        <div class="content">1</div>
+        <div class="content">1</div>
+    </div>
+    
+</body>
+</html>
